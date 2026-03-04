@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="tests" name="Failed suite [ParallelSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="3" parallel="tests" name="SimpleFormTests(failed)">
+    <classes>
+      <class name="Lamdatest.SimpleFormDemoParallelTest">
+        <methods>
+          <include name="simpleFormTest" invocation-numbers="0 1"/>
+        </methods>
+      </class> <!-- Lamdatest.SimpleFormDemoParallelTest -->
+    </classes>
+  </test> <!-- SimpleFormTests(failed) -->
+  <test thread-count="3" parallel="tests" name="SliderTests(failed)">
+    <classes>
+      <class name="Lamdatest.DragDropSliderParallelTest">
+        <methods>
+          <include name="dragSliderTest" invocation-numbers="0 1"/>
+        </methods>
+      </class> <!-- Lamdatest.DragDropSliderParallelTest -->
+    </classes>
+  </test> <!-- SliderTests(failed) -->
+  <test thread-count="3" parallel="tests" name="InputFormTests(failed)">
+    <classes>
+      <class name="Lamdatest.InputFormSubmitParallelTest">
+        <methods>
+          <include name="inputFormTest" invocation-numbers="0 1"/>
+        </methods>
+      </class> <!-- Lamdatest.InputFormSubmitParallelTest -->
+    </classes>
+  </test> <!-- InputFormTests(failed) -->
+</suite> <!-- Failed suite [ParallelSuite] -->

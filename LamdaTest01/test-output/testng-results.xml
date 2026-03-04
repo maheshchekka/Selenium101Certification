@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="0" failed="6" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-04T09:41:43 IST" name="ParallelSuite" finished-at="2026-03-04T09:41:52 IST" duration-ms="9079">
+    <groups>
+    </groups>
+    <test started-at="2026-03-04T09:41:43 IST" name="SimpleFormTests" finished-at="2026-03-04T09:41:51 IST" duration-ms="8743">
+      <class name="Lamdatest.SimpleFormDemoParallelTest">
+        <test-method signature="simpleFormTest(java.lang.String,java.lang.String,java.lang.String,java.lang.reflect.Method)[pri:0, instance:Lamdatest.SimpleFormDemoParallelTest@7674f035]" started-at="2026-03-04T09:41:43 IST" name="simpleFormTest" data-provider="browserData" finished-at="2026-03-04T09:41:51 IST" duration-ms="8690" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows 10]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[latest]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[public void Lamdatest.SimpleFormDemoParallelTest.simpleFormTest(java.lang.String,java.lang.String,java.lang.String,java.lang.reflect.Method) throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 400. Message: LT01KJVGPW39Y24836CMFDRDW3FH-VRCCX-AP-SOUTH-1: Lifetime Minutes Exhausted for desktop-automation 
+Host info: host: 'MAHESH', ip: '172.20.10.11'
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [null, newSession {capabilities=[Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildFORM, name: simpleFormTest-chrome, username: maheshbabuchekka17, w3c: true}, browserName: chrome, browserVersion: latest, goog:chromeOptions: {args: [], extensions: []}, platformName: Windows 10}]}]
+Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildFORM, name: simpleFormTest-chrome, username: maheshbabuchekka17, w3c: true}, browserName: chrome, browserVersion: latest, goog:chromeOptions: {args: [], extensions: []}, platformName: Windows 10}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 400. Message: LT01KJVGPW39Y24836CMFDRDW3FH-VRCCX-AP-SOUTH-1: Lifetime Minutes Exhausted for desktop-automation 
+Host info: host: 'MAHESH', ip: '172.20.10.11'
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [null, newSession {capabilities=[Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildFORM, name: simpleFormTest-chrome, username: maheshbabuchekka17, w3c: true}, browserName: chrome, browserVersion: latest, goog:chromeOptions: {args: [], extensions: []}, platformName: Windows 10}]}]
+Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildFORM, name: simpleFormTest-chrome, username: maheshbabuchekka17, w3c: true}, browserName: chrome, browserVersion: latest, goog:chromeOptions: {args: [], extensions: []}, platformName: Windows 10}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:195)
+at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:53)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:604)
+at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:288)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:211)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:171)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:167)
+at Lamdatest.SimpleFormDemoParallelTest.simpleFormTest(SimpleFormDemoParallelTest.java:49)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:81)
+at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- simpleFormTest -->
+        <test-method signature="simpleFormTest(java.lang.String,java.lang.String,java.lang.String,java.lang.reflect.Method)[pri:0, instance:Lamdatest.SimpleFormDemoParallelTest@7674f035]" started-at="2026-03-04T09:41:43 IST" name="simpleFormTest" data-provider="browserData" finished-at="2026-03-04T09:41:51 IST" duration-ms="8398" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[macOS Catalina]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[latest]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[public void Lamdatest.SimpleFormDemoParallelTest.simpleFormTest(java.lang.String,java.lang.String,java.lang.String,java.lang.reflect.Method) throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 400. Message: LT01KJVGPW5DTV5DVNX5FAKCET1J-VRCCX-AP-SOUTH-1: Lifetime Minutes Exhausted for desktop-automation 
+Host info: host: 'MAHESH', ip: '172.20.10.11'
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [null, newSession {capabilities=[Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildFORM, name: simpleFormTest-safari, username: maheshbabuchekka17, w3c: true}, browserName: safari, browserVersion: latest, platformName: macOS Catalina}]}]
+Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildFORM, name: simpleFormTest-safari, username: maheshbabuchekka17, w3c: true}, browserName: safari, browserVersion: latest, platformName: macOS Catalina}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 400. Message: LT01KJVGPW5DTV5DVNX5FAKCET1J-VRCCX-AP-SOUTH-1: Lifetime Minutes Exhausted for desktop-automation 
+Host info: host: 'MAHESH', ip: '172.20.10.11'
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [null, newSession {capabilities=[Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildFORM, name: simpleFormTest-safari, username: maheshbabuchekka17, w3c: true}, browserName: safari, browserVersion: latest, platformName: macOS Catalina}]}]
+Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildFORM, name: simpleFormTest-safari, username: maheshbabuchekka17, w3c: true}, browserName: safari, browserVersion: latest, platformName: macOS Catalina}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:195)
+at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:53)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:604)
+at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:288)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:211)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:171)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:167)
+at Lamdatest.SimpleFormDemoParallelTest.simpleFormTest(SimpleFormDemoParallelTest.java:55)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:81)
+at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- simpleFormTest -->
+      </class> <!-- Lamdatest.SimpleFormDemoParallelTest -->
+    </test> <!-- SimpleFormTests -->
+    <test started-at="2026-03-04T09:41:43 IST" name="SliderTests" finished-at="2026-03-04T09:41:51 IST" duration-ms="8844">
+      <class name="Lamdatest.DragDropSliderParallelTest">
+        <test-method signature="dragSliderTest(java.lang.String,java.lang.String,java.lang.String,java.lang.reflect.Method)[pri:0, instance:Lamdatest.DragDropSliderParallelTest@1033576a]" started-at="2026-03-04T09:41:43 IST" name="dragSliderTest" data-provider="browserData" finished-at="2026-03-04T09:41:51 IST" duration-ms="8798" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows 10]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[latest]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[public void Lamdatest.DragDropSliderParallelTest.dragSliderTest(java.lang.String,java.lang.String,java.lang.String,java.lang.reflect.Method) throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 400. Message: LT01KJVGPW1NHESSPFZRGTKX7HPA-9FVZ4-AP-SOUTH-1: Lifetime Minutes Exhausted for desktop-automation 
+Host info: host: 'MAHESH', ip: '172.20.10.11'
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [null, newSession {capabilities=[Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuild_Slider, name: dragSliderTest - chrome, project: TestMu AI, username: maheshbabuchekka17, w3c: true}, browserName: chrome, browserVersion: latest, goog:chromeOptions: {args: [], extensions: []}, platformName: Windows 10}]}]
+Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuild_Slider, name: dragSliderTest - chrome, project: TestMu AI, username: maheshbabuchekka17, w3c: true}, browserName: chrome, browserVersion: latest, goog:chromeOptions: {args: [], extensions: []}, platformName: Windows 10}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 400. Message: LT01KJVGPW1NHESSPFZRGTKX7HPA-9FVZ4-AP-SOUTH-1: Lifetime Minutes Exhausted for desktop-automation 
+Host info: host: 'MAHESH', ip: '172.20.10.11'
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [null, newSession {capabilities=[Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuild_Slider, name: dragSliderTest - chrome, project: TestMu AI, username: maheshbabuchekka17, w3c: true}, browserName: chrome, browserVersion: latest, goog:chromeOptions: {args: [], extensions: []}, platformName: Windows 10}]}]
+Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuild_Slider, name: dragSliderTest - chrome, project: TestMu AI, username: maheshbabuchekka17, w3c: true}, browserName: chrome, browserVersion: latest, goog:chromeOptions: {args: [], extensions: []}, platformName: Windows 10}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:195)
+at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:53)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:604)
+at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:288)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:211)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:171)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:167)
+at Lamdatest.DragDropSliderParallelTest.dragSliderTest(DragDropSliderParallelTest.java:56)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:81)
+at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dragSliderTest -->
+        <test-method signature="dragSliderTest(java.lang.String,java.lang.String,java.lang.String,java.lang.reflect.Method)[pri:0, instance:Lamdatest.DragDropSliderParallelTest@1033576a]" started-at="2026-03-04T09:41:43 IST" name="dragSliderTest" data-provider="browserData" finished-at="2026-03-04T09:41:51 IST" duration-ms="8629" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[macOS Catalina]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[latest]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[public void Lamdatest.DragDropSliderParallelTest.dragSliderTest(java.lang.String,java.lang.String,java.lang.String,java.lang.reflect.Method) throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 400. Message: LT01KJVGPW4F5Z7H48K0RTWEBTWH-NLFPC-AP-SOUTH-1: Lifetime Minutes Exhausted for desktop-automation 
+Host info: host: 'MAHESH', ip: '172.20.10.11'
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [null, newSession {capabilities=[Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuild_Slider, name: dragSliderTest - safari, project: TestMu AI, username: maheshbabuchekka17, w3c: true}, browserName: safari, browserVersion: latest, platformName: macOS Catalina}]}]
+Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuild_Slider, name: dragSliderTest - safari, project: TestMu AI, username: maheshbabuchekka17, w3c: true}, browserName: safari, browserVersion: latest, platformName: macOS Catalina}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 400. Message: LT01KJVGPW4F5Z7H48K0RTWEBTWH-NLFPC-AP-SOUTH-1: Lifetime Minutes Exhausted for desktop-automation 
+Host info: host: 'MAHESH', ip: '172.20.10.11'
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [null, newSession {capabilities=[Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuild_Slider, name: dragSliderTest - safari, project: TestMu AI, username: maheshbabuchekka17, w3c: true}, browserName: safari, browserVersion: latest, platformName: macOS Catalina}]}]
+Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuild_Slider, name: dragSliderTest - safari, project: TestMu AI, username: maheshbabuchekka17, w3c: true}, browserName: safari, browserVersion: latest, platformName: macOS Catalina}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:195)
+at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:53)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:604)
+at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:288)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:211)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:171)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:167)
+at Lamdatest.DragDropSliderParallelTest.dragSliderTest(DragDropSliderParallelTest.java:65)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:81)
+at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dragSliderTest -->
+      </class> <!-- Lamdatest.DragDropSliderParallelTest -->
+    </test> <!-- SliderTests -->
+    <test started-at="2026-03-04T09:41:43 IST" name="InputFormTests" finished-at="2026-03-04T09:41:52 IST" duration-ms="9079">
+      <class name="Lamdatest.InputFormSubmitParallelTest">
+        <test-method signature="inputFormTest(java.lang.String,java.lang.String,java.lang.String,java.lang.reflect.Method)[pri:0, instance:Lamdatest.InputFormSubmitParallelTest@7188af83]" started-at="2026-03-04T09:41:43 IST" name="inputFormTest" data-provider="browserData" finished-at="2026-03-04T09:41:51 IST" duration-ms="8398" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows 10]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[latest]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[public void Lamdatest.InputFormSubmitParallelTest.inputFormTest(java.lang.String,java.lang.String,java.lang.String,java.lang.reflect.Method) throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 400. Message: LT01KJVGPW5QTJF829X89T2Q472T-NLFPC-AP-SOUTH-1: Lifetime Minutes Exhausted for desktop-automation 
+Host info: host: 'MAHESH', ip: '172.20.10.11'
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [null, newSession {capabilities=[Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildINPUT, name: inputFormTest-chrome, username: maheshbabuchekka17, w3c: true}, browserName: chrome, browserVersion: latest, goog:chromeOptions: {args: [], extensions: []}, platformName: Windows 10}]}]
+Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildINPUT, name: inputFormTest-chrome, username: maheshbabuchekka17, w3c: true}, browserName: chrome, browserVersion: latest, goog:chromeOptions: {args: [], extensions: []}, platformName: Windows 10}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 400. Message: LT01KJVGPW5QTJF829X89T2Q472T-NLFPC-AP-SOUTH-1: Lifetime Minutes Exhausted for desktop-automation 
+Host info: host: 'MAHESH', ip: '172.20.10.11'
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [null, newSession {capabilities=[Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildINPUT, name: inputFormTest-chrome, username: maheshbabuchekka17, w3c: true}, browserName: chrome, browserVersion: latest, goog:chromeOptions: {args: [], extensions: []}, platformName: Windows 10}]}]
+Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildINPUT, name: inputFormTest-chrome, username: maheshbabuchekka17, w3c: true}, browserName: chrome, browserVersion: latest, goog:chromeOptions: {args: [], extensions: []}, platformName: Windows 10}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:195)
+at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:53)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:604)
+at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:288)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:211)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:171)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:167)
+at Lamdatest.InputFormSubmitParallelTest.inputFormTest(InputFormSubmitParallelTest.java:49)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:81)
+at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- inputFormTest -->
+        <test-method signature="inputFormTest(java.lang.String,java.lang.String,java.lang.String,java.lang.reflect.Method)[pri:0, instance:Lamdatest.InputFormSubmitParallelTest@7188af83]" started-at="2026-03-04T09:41:43 IST" name="inputFormTest" data-provider="browserData" finished-at="2026-03-04T09:41:52 IST" duration-ms="9031" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[macOS Catalina]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[latest]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[public void Lamdatest.InputFormSubmitParallelTest.inputFormTest(java.lang.String,java.lang.String,java.lang.String,java.lang.reflect.Method) throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 400. Message: LT01KJVGPW1ZKEZV0H2ZX4THA8J2-VRCCX-AP-SOUTH-1: Lifetime Minutes Exhausted for desktop-automation 
+Host info: host: 'MAHESH', ip: '172.20.10.11'
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [null, newSession {capabilities=[Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildINPUT, name: inputFormTest-safari, username: maheshbabuchekka17, w3c: true}, browserName: safari, browserVersion: latest, platformName: macOS Catalina}]}]
+Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildINPUT, name: inputFormTest-safari, username: maheshbabuchekka17, w3c: true}, browserName: safari, browserVersion: latest, platformName: macOS Catalina}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 400. Message: LT01KJVGPW1ZKEZV0H2ZX4THA8J2-VRCCX-AP-SOUTH-1: Lifetime Minutes Exhausted for desktop-automation 
+Host info: host: 'MAHESH', ip: '172.20.10.11'
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [null, newSession {capabilities=[Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildINPUT, name: inputFormTest-safari, username: maheshbabuchekka17, w3c: true}, browserName: safari, browserVersion: latest, platformName: macOS Catalina}]}]
+Capabilities {LT:Options: {accessKey: LT_zYAnxH2Mpl8bFsz8x7V4c3OX..., build: ParallelBuildINPUT, name: inputFormTest-safari, username: maheshbabuchekka17, w3c: true}, browserName: safari, browserVersion: latest, platformName: macOS Catalina}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:195)
+at org.openqa.selenium.remote.TracedCommandExecutor.execute(TracedCommandExecutor.java:53)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:604)
+at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:288)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:211)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:171)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:167)
+at Lamdatest.InputFormSubmitParallelTest.inputFormTest(InputFormSubmitParallelTest.java:55)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:81)
+at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- inputFormTest -->
+      </class> <!-- Lamdatest.InputFormSubmitParallelTest -->
+    </test> <!-- InputFormTests -->
+  </suite> <!-- ParallelSuite -->
+</testng-results>
